@@ -1,0 +1,43 @@
+export const theme = {
+  colors: {
+    forestDark: '#071f16',
+    forestSidebar: '#0f3628',
+    forestPrimary: '#196749',
+    forestAccent: '#24825c',
+    forestSoft: '#eef7f2',
+    moss: '#729c28',
+    amber: '#d99b26',
+    danger: '#dc2626',
+    canvas: '#f1f5f2',
+  },
+  statusBadgeMap: {
+    OPTIMAL: { label: 'Óptima', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', dot: 'bg-emerald-500' },
+    ACTIVE: { label: 'Activo', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', dot: 'bg-emerald-500' },
+    ONLINE: { label: 'En línea', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', dot: 'bg-emerald-500' },
+    HEALTHY: { label: 'Hoja Sana', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', dot: 'bg-emerald-500' },
+    VALID: { label: 'Válido', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', dot: 'bg-emerald-500' },
+    READY: { label: 'Listo', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', dot: 'bg-emerald-500' },
+    NONE: { label: 'Sin daño', bg: 'bg-emerald-50', text: 'text-emerald-700', border: 'border-emerald-200', dot: 'bg-emerald-500' },
+
+    WARNING: { label: 'Alerta', bg: 'bg-amber-50', text: 'text-amber-700', border: 'border-amber-200', dot: 'bg-amber-500' },
+    MODERATE: { label: 'Moderada', bg: 'bg-amber-50', text: 'text-amber-700', border: 'border-amber-200', dot: 'bg-amber-500' },
+    AT_RISK: { label: 'En riesgo', bg: 'bg-amber-50', text: 'text-amber-700', border: 'border-amber-200', dot: 'bg-amber-500' },
+    MAINTENANCE: { label: 'Mantenimiento', bg: 'bg-amber-50', text: 'text-amber-700', border: 'border-amber-200', dot: 'bg-amber-500' },
+    LOW: { label: 'Baja', bg: 'bg-sky-50', text: 'text-sky-700', border: 'border-sky-200', dot: 'bg-sky-500' },
+    INFO: { label: 'Info', bg: 'bg-sky-50', text: 'text-sky-700', border: 'border-sky-200', dot: 'bg-sky-500' },
+
+    HIGH: { label: 'Alta', bg: 'bg-orange-50', text: 'text-orange-700', border: 'border-orange-200', dot: 'bg-orange-500' },
+    OUT_OF_RANGE: { label: 'Fuera de rango', bg: 'bg-orange-50', text: 'text-orange-700', border: 'border-orange-200', dot: 'bg-orange-500' },
+    CRITICAL: { label: 'Crítica', bg: 'bg-red-50', text: 'text-red-700', border: 'border-red-200', dot: 'bg-red-500' },
+    OFFLINE: { label: 'Desconectado', bg: 'bg-slate-100', text: 'text-slate-600', border: 'border-slate-200', dot: 'bg-slate-400' },
+    HARVESTED: { label: 'Cosechado', bg: 'bg-slate-100', text: 'text-slate-700', border: 'border-slate-200', dot: 'bg-slate-500' },
+
+    WOKWI: { label: 'Wokwi ESP32', bg: 'bg-indigo-50', text: 'text-indigo-700', border: 'border-indigo-200', dot: 'bg-indigo-500' },
+    RASPBERRY_PI: { label: 'Raspberry Pi', bg: 'bg-rose-50', text: 'text-rose-700', border: 'border-rose-200', dot: 'bg-rose-500' },
+    ESP32: { label: 'ESP32 Campo', bg: 'bg-teal-50', text: 'text-teal-700', border: 'border-teal-200', dot: 'bg-teal-500' },
+    AI_ENGINE: { label: 'Motor IA', bg: 'bg-purple-50', text: 'text-purple-700', border: 'border-purple-200', dot: 'bg-purple-500' },
+    DISEASE: { label: 'Enfermedad', bg: 'bg-red-50', text: 'text-red-700', border: 'border-red-200', dot: 'bg-red-500' },
+    PEST: { label: 'Plaga', bg: 'bg-orange-50', text: 'text-orange-700', border: 'border-orange-200', dot: 'bg-orange-500' },
+  },
+  chartColors: ['#196749', '#d99b26', '#dc2626', '#0284c7', '#729c28', '#7c3aed'],
+};

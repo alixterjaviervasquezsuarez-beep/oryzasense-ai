@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-canvas text-slate-800 font-sans antialiased;
+  }
+}
+
+/* Custom Leaflet numbered pin marker styles */
+.oryza-pin-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.oryza-pin {
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px 9999px 9999px 4px;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 6px 14px rgba(7, 31, 22, 0.35);
+  transition: transform 0.15s ease;
+}
+
+.oryza-pin:hover {
+  transform: rotate(-45deg) scale(1.1);
+}
+
+.oryza-pin > span {
+  transform: rotate(45deg);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.leaflet-container {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  z-index: 1;
+}
+
+/* Scrollbar sutil */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5cf;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9fb0a6;
+}

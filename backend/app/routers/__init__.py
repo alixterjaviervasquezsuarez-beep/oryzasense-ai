@@ -1,0 +1,31 @@
+from app.routers import (
+    activity_router,
+    alerts_router,
+    auth_router,
+    catalog_router,
+    crops_router,
+    dashboard_router,
+    devices_router,
+    diagnosis_router,
+    farmers_router,
+    plots_router,
+    reports_router,
+    telemetry_router,
+    ws_router,
+)
+
+__all__ = [
+    "activity_router",
+    "alerts_router",
+    "auth_router",
+    "catalog_router",
+    "crops_router",
+    "dashboard_router",
+    "devices_router",
+    "diagnosis_router",
+    "farmers_router",
+    "plots_router",
+    "reports_router",
+    "telemetry_router",
+    "ws_router",
+]
